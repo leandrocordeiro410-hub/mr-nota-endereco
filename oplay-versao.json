@@ -1,6 +1,6 @@
 {
-  "version": "0.9.32",
-  "versionCode": 47,
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1ZxSQ56ipvh4KmtviM_DKDQVEO2dCd5WW&export=download&confirm=t",
-  "notes": "Filmes aparecem na TV sem esperar baixar a lista inteira e Series abre sem demorar."
+  "version": "0.9.33",
+  "versionCode": 48,
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1QI0ZRI8LCNWG9oU5aGRiMgUUraQeGyYs&export=download&confirm=t",
+  "notes": "Filmes e Series aparecem na TV sem esperar a lista inteira, busca acha no que ja baixou e o app trava menos."
 }
