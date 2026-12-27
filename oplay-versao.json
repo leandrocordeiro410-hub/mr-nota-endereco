@@ -1,6 +1,6 @@
 {
-  "version": "0.9.41",
-  "versionCode": 56,
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1DgENf0CuzzpZjm0ikd1dGzEpbEU8SlnF&export=download&confirm=t",
-  "notes": "Capas das fileiras da home da TV largas 16:9 tipo Google Play Filmes: canal com logo legivel (SporTV, Premiere), filme/serie com imagem larga ou poster composto sem deformar, item sem capa com cartao de nome. Nada de card cinza."
+  "version": "0.9.42",
+  "versionCode": 57,
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1QXJ85BwcVsmvUf52hWlYBe_E-gHAyIJR&export=download&confirm=t",
+  "notes": "Minha lista reorganizada em cards por secao: Minha lista, Favoritos, Celular e TV, Home da TV, Atualizacao, Aparelho, Diagnostico e Conta. OK abre a secao, voltar retorna pra grade."
 }
