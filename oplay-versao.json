@@ -1,6 +1,6 @@
 {
-  "version": "0.9.43",
-  "versionCode": 58,
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1Z5ZCeYf5-kKH1Alwh47H3A1CBq_kVg_k&export=download&confirm=t",
-  "notes": "Loop do assistir de novo corrigido: pedido da home da TV vale uma vez so, reiniciar nao volta pro mesmo filme. Publicacao das fileiras coalescida fora do clique."
+  "version": "0.9.44",
+  "versionCode": 59,
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1J767OtW895ojtpgWF9XfJnD2-zcODRvC&export=download&confirm=t",
+  "notes": "Cache do GitHub furado: consulta de atualizacao sempre fresca, com segunda fonte pela API quando o raw serve a copia velha. Sem esperar pra versao nova aparecer."
 }
