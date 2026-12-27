@@ -1,6 +1,6 @@
 {
-  "version": "0.9.37",
-  "versionCode": 52,
-  "apkUrl": "https://drive.usercontent.google.com/download?id=13-hpqyGVaCnbLkRLcEWh_cBGnZqo13As&export=download&confirm=t",
-  "notes": "Series entra rapido sem texto de espera, serie existente aparece na busca, nao fecha parado e recentes na home da TV."
+  "version": "0.9.38",
+  "versionCode": 53,
+  "apkUrl": "https://drive.usercontent.google.com/download?id=12Qdy9E6Z0I5fAUzNDjqrdSWG7blcRK3e&export=download&confirm=t",
+  "notes": "Recentes na home da TV corrigidos: logo do canal, Ver a seguir do sistema e botao em Minha lista pra aprovar a fileira."
 }
