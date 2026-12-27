@@ -1,6 +1,6 @@
 {
-  "version": "0.9.40",
-  "versionCode": 55,
-  "apkUrl": "https://drive.usercontent.google.com/download?id=10PY2jqM9IFQ6NEZtFl01-qG8KT4WkRYS&export=download&confirm=t",
-  "notes": "5 fileiras do Oplay na home da TV: TV ao vivo, Filmes, Series, Kids e Esportes, com recentes e favoritos primeiro. Continuar assistindo volta de onde parou, com barrinha e tempo."
+  "version": "0.9.41",
+  "versionCode": 56,
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1DgENf0CuzzpZjm0ikd1dGzEpbEU8SlnF&export=download&confirm=t",
+  "notes": "Capas das fileiras da home da TV largas 16:9 tipo Google Play Filmes: canal com logo legivel (SporTV, Premiere), filme/serie com imagem larga ou poster composto sem deformar, item sem capa com cartao de nome. Nada de card cinza."
 }
