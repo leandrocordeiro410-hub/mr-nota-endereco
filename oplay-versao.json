@@ -1,6 +1,6 @@
 {
-  "version": "0.9.45",
-  "versionCode": 60,
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1_5NJVO5GfsFf-c-0o-Z3x5n5-J8y-jVk&export=download&confirm=t",
-  "notes": "Reinicio corrigido: assistindo, nada pesado roda atras do player (fileiras, atualizacao e indice esperam fechar). Buffer com teto de memoria e diagnostico da ultima queda em Minha lista."
+  "version": "0.9.46",
+  "versionCode": 61,
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1nO49VcvZzdOUrWoCRtHvc2pKJmO6DOhz&export=download&confirm=t",
+  "notes": "Player em processo proprio, longe do catalogo: se a TV apertar a memoria assistindo, o filme continua e o catalogo reabre sozinho ao fechar. Foco esquerda/direita um item por toque, sem pular. Diagnostico da queda mais detalhado em Minha lista."
 }
