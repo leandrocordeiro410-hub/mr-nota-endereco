@@ -1,6 +1,6 @@
 {
-  "version": "0.9.34",
-  "versionCode": 49,
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1sj5cPSkrTDhzRt-q_VPrNhJwmHaPhPHb&export=download&confirm=t",
-  "notes": "Abre direto no catalogo salvo, sem baixar a lista toda vez. Series e busca mostram direto, sem aviso de carregando."
+  "version": "0.9.35",
+  "versionCode": 50,
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1vM5VqtvX44aDoiMjF0-Kyvyk8L-MtP5K&export=download&confirm=t",
+  "notes": "Busca de Series mostra os itens na grade. Clicar e digitar sem travar. Subir da grade vai pra busca."
 }
