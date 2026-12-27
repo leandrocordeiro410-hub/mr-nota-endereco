@@ -1,6 +1,6 @@
 {
-  "version": "0.9.39",
-  "versionCode": 54,
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1P5sgis6c9_gBceTIxrzhHu-fBogI1qH3&export=download&confirm=t",
-  "notes": "Continuar assistindo: volta de onde parou ao tocar na capa da home, nos recentes e ao reabrir o filme ou episodio, com barrinha de progresso e tempo (faltam X min). Botao Do zero no detalhe e no player."
+  "version": "0.9.40",
+  "versionCode": 55,
+  "apkUrl": "https://drive.usercontent.google.com/download?id=10PY2jqM9IFQ6NEZtFl01-qG8KT4WkRYS&export=download&confirm=t",
+  "notes": "5 fileiras do Oplay na home da TV: TV ao vivo, Filmes, Series, Kids e Esportes, com recentes e favoritos primeiro. Continuar assistindo volta de onde parou, com barrinha e tempo."
 }
