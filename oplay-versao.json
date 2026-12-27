@@ -1,6 +1,6 @@
 {
-  "version": "0.9.44",
-  "versionCode": 59,
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1J767OtW895ojtpgWF9XfJnD2-zcODRvC&export=download&confirm=t",
-  "notes": "Cache do GitHub furado: consulta de atualizacao sempre fresca, com segunda fonte pela API quando o raw serve a copia velha. Sem esperar pra versao nova aparecer."
+  "version": "0.9.45",
+  "versionCode": 60,
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1_5NJVO5GfsFf-c-0o-Z3x5n5-J8y-jVk&export=download&confirm=t",
+  "notes": "Reinicio corrigido: assistindo, nada pesado roda atras do player (fileiras, atualizacao e indice esperam fechar). Buffer com teto de memoria e diagnostico da ultima queda em Minha lista."
 }
