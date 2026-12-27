@@ -1,6 +1,6 @@
 {
-  "version": "0.9.35",
-  "versionCode": 50,
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1vM5VqtvX44aDoiMjF0-Kyvyk8L-MtP5K&export=download&confirm=t",
-  "notes": "Busca de Series mostra os itens na grade. Clicar e digitar sem travar. Subir da grade vai pra busca."
+  "version": "0.9.36",
+  "versionCode": 51,
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1l4qgC8R1s1_ANrqxRdiQ1qdCAyxUUraS&export=download&confirm=t",
+  "notes": "Corrige o tropeco ao abrir e a atualizacao que so aparecia depois de limpar dados."
 }
