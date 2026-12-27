@@ -1,6 +1,6 @@
 {
-  "version": "0.9.38",
-  "versionCode": 53,
-  "apkUrl": "https://drive.usercontent.google.com/download?id=12Qdy9E6Z0I5fAUzNDjqrdSWG7blcRK3e&export=download&confirm=t",
-  "notes": "Recentes na home da TV corrigidos: logo do canal, Ver a seguir do sistema e botao em Minha lista pra aprovar a fileira."
+  "version": "0.9.39",
+  "versionCode": 54,
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1P5sgis6c9_gBceTIxrzhHu-fBogI1qH3&export=download&confirm=t",
+  "notes": "Continuar assistindo: volta de onde parou ao tocar na capa da home, nos recentes e ao reabrir o filme ou episodio, com barrinha de progresso e tempo (faltam X min). Botao Do zero no detalhe e no player."
 }
