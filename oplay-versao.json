@@ -1,6 +1,6 @@
 {
-  "version": "0.9.33",
-  "versionCode": 48,
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1QI0ZRI8LCNWG9oU5aGRiMgUUraQeGyYs&export=download&confirm=t",
-  "notes": "Filmes e Series aparecem na TV sem esperar a lista inteira, busca acha no que ja baixou e o app trava menos."
+  "version": "0.9.34",
+  "versionCode": 49,
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1sj5cPSkrTDhzRt-q_VPrNhJwmHaPhPHb&export=download&confirm=t",
+  "notes": "Abre direto no catalogo salvo, sem baixar a lista toda vez. Series e busca mostram direto, sem aviso de carregando."
 }
